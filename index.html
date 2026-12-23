@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zaidan Arizky | Content Creator</title>
+  <style>
+    :root {
+      --bg: #0d0d0d;
+      --text: #f2f2f2;
+      --muted: #9a9a9a;
+      --accent: #e8b04b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header, section { max-width: 960px; margin: 0 auto; padding: 48px 24px; }
+    h1 { font-size: 2.4rem; margin-bottom: 8px; }
+    h2 { font-size: 1.4rem; margin-bottom: 20px; color: var(--accent); }
+    .tagline { color: var(--muted); font-size: 1.1rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #1a1a1a;
+      border-radius: 12px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      transition: transform .2s;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+    .card p { padding: 12px 16px 16px; font-size: 0.95rem; }
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 20px;
+      background: var(--accent);
+      color: #000;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer { text-align: center; color: var(--muted); padding: 32px 24px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Zaidan Arizky</h1>
+    <p class="tagline">Content creator & cinematic vlogger. Bikin vlog harian dengan gaya sinematik.</p>
+    <div style="margin-top:20px; display:flex; gap:12px; flex-wrap:wrap;">
+      <a class="btn" href="https://www.youtube.com/@zaidanarizkyyy">Subscribe di YouTube</a>
+      <a class="btn" href="https://www.instagram.com/zaidanarizkyy/">Instagram</a>
+      <a class="btn" href="https://www.linkedin.com/in/zaidanarizky">LinkedIn</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Video Pilihan</h2>
+    <div class="grid">
+      <a class="card" href="https://www.youtube.com/watch?v=qquT_Ql213M">
+        <img src="https://img.youtube.com/vi/qquT_Ql213M/hqdefault.jpg" alt="Video cinematic 1">
+        <p>Vlog Cinematic #1</p>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=AM3lIvzHFTs">
+        <img src="https://img.youtube.com/vi/AM3lIvzHFTs/hqdefault.jpg" alt="Video cinematic 2">
+        <p>Vlog Cinematic #2</p>
+      </a>
+      <a class="card" href="https://www.youtube.com/watch?v=4i2gF_iev2U">
+        <img src="https://img.youtube.com/vi/4i2gF_iev2U/hqdefault.jpg" alt="Video cinematic 3">
+        <p>Vlog Cinematic #3</p>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Kolaborasi</h2>
+    <p>Terbuka untuk kerja sama brand, endorsement, dan kolaborasi kreatif.</p>
+    <p style="margin-top:12px;">Kontak: <a href="mailto:zaidanarizky.work@gmail.com" style="color:var(--accent);">zaidanarizky.work@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Zaidan Arizky</p>
+  </footer>
+
+</body>
+</html>
